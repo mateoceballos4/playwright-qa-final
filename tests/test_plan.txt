@@ -1,0 +1,11 @@
+SauceDemo (https://www.saucedemo.com/)
+FLow: login > add products > cart > checkout
+
+Log in
+  1. Valid user can log in and see inventory page
+  2. Locked user cannot log in and sees correct error
+Products and cart
+  3. User can add two products to cart and verify badge count
+  4. User can remove one product and verify cart updates
+Chckout
+  5. User can complete checkout and see success message
